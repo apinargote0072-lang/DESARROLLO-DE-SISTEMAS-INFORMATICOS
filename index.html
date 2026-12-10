@@ -7,7 +7,8 @@
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-    <header>
+
+    <header class="encabezado">
         <h1>Sistema de Control de Rescate y Adopción Animal</h1>
         <p>Refugio Huellas de Esperanza</p>
     </header>
@@ -20,8 +21,9 @@
         </ul>
     </nav>
 
-    <main>
-        <section>
+    <main class="contenedor-principal">
+
+        <section class="seccion">
             <h2>Bienvenido al refugio</h2>
             <p>
                 Este sistema permite registrar, consultar
@@ -29,48 +31,56 @@
             </p>
         </section>
 
-        <section>
+        <section class="seccion">
             <h2>Resumen del refugio</h2>
 
-            <article>
-                <h3>Animales registrados</h3>
-                <p>24 animales registrados.</p>
-            </article>
+            <div class="dashboard-grid">
 
-            <article>
-                <h3>En recuperación</h3>
-                <p>8 animales reciben atención veterinaria.</p>
-            </article>
+                <article class="tarjeta">
+                    <h3>Animales registrados</h3>
+                    <p>24 animales registrados.</p>
+                </article>
 
-            <article>
-                <h3>Disponibles para adopción</h3>
-                <p>6 animales buscan un nuevo hogar.</p>
-            </article>
+                <article class="tarjeta">
+                    <h3>En recuperación</h3>
+                    <p>8 animales reciben atención veterinaria.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Disponibles para adopción</h3>
+                    <p>6 animales buscan un nuevo hogar.</p>
+                </article>
+
+            </div>
         </section>
 
-        <section>
+        <section class="seccion">
             <h2>Acciones principales</h2>
-            <article>
-                <h3>Registrar un rescate</h3>
-                <p>
-                    <a href="reportar.html">
-                        Registrar un nuevo animal
-                    </a>
-                </p>
-            </article>
 
-            <article>
-                <h3>Consultar rescates</h3>
-                <p>
-                    <a href="rescates.html">
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Registrar un rescate</h3>
+                    <p>Registrar un nuevo animal en el sistema.</p>
+                    <a href="reportar.html" class="btn btn-primario">
+                        Registrar rescate
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Consultar rescates</h3>
+                    <p>Consultar los casos registrados.</p>
+                    <a href="rescates.html" class="btn btn-secundario">
                         Ver casos registrados
                     </a>
-                </p>
-            </article>
+                </article>
+
+            </div>
         </section>
+
     </main>
 
-    <footer>
+    <footer class="pie">
         <p>Contacto: refugio@huellasdeesperanza.org</p>
         <p>© 2026 Sistema de Rescate y Adopción Animal</p>
     </footer>

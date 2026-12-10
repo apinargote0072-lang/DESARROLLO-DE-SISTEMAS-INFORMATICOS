@@ -576,3 +576,112 @@ a {
         animation-duration: 0.01ms !important;
     }
 }
+/* =====================================
+   ACTIVIDAD 6 - LAYOUT RESPONSIVE
+   ===================================== */
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-principal {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* DISTRIBUCION DEL DASHBOARD */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* CONTENEDOR DE TARJETAS */
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* TARJETAS FLEXIBLES */
+.tarjeta {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* FORMULARIOS ADAPTABLES */
+.formulario {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.formulario input:not([type="radio"]):not([type="checkbox"]),
+.formulario select,
+.formulario textarea {
+    width: 100%;
+}
+/* TABLAS ADAPTABLES */
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenedor-principal {
+        width: 95%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .formulario {
+        max-width: 100%;
+    }
+}
+
+/* CELULARES */
+@media screen and (max-width: 480px) {
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-principal {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .seccion {
+        padding: 15px;
+    }
+
+    .contenedor-tarjetas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .formulario input,
+    .formulario select,
+    .formulario textarea,
+    .formulario button {
+        width: 100%;
+    }
+
+    .tabla-contenedor {
+        width: 100%;
+    }
+
+    .encabezado h1,
+    header h1 {
+        font-size: 22px;
+    }
+}
